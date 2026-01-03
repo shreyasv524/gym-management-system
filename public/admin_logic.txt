@@ -1,0 +1,82 @@
+# Admin Panel Functionality Logic & Queries
+# This file explains how the Admin Panel works in simple steps.
+
+# 1. ADMIN LOGIN
+# Logic: Check if the email and password match an admin in the database.
+# Query: 
+SELECT * FROM Admins WHERE email = 'user_email@example.com';
+# If found: Verify password. If password matches, start session.
+
+# 2. ADMIN REGISTER
+# Logic: Create a new admin account.
+# Query: 
+INSERT INTO Admins (full_name, username, email, password_hash) VALUES ('Name', 'User', 'email@test.com', 'hashed_pass');
+
+# 3. DASHBOARD STATS (Filtered by Admin)
+# Logic: Count only the members and trainers created by the logged-in admin.
+# Queries:
+# - Count Members:
+SELECT COUNT(*) FROM Members WHERE created_by_admin_id = [Logged_In_Admin_ID];
+
+# - Count Active Trainers:
+SELECT COUNT(*) FROM Trainers WHERE status='Active' AND created_by_admin_id = [Logged_In_Admin_ID];
+
+# - Daily Attendance (Check-ins):
+#   (We join tables to check if the trainer belongs to this admin)
+SELECT COUNT(*) FROM TrainerAttendance 
+JOIN Trainers ON TrainerAttendance.trainer_id = Trainers.trainer_id
+WHERE date = 'Today' AND status = 'Present' AND Trainers.created_by_admin_id = [Logged_In_Admin_ID];
+
+# 4. DASHBOARD CHART (Member Growth)
+# Logic: Count new members for each month of the current year.
+# Query:
+SELECT MONTH(join_date) as month, COUNT(*) as count 
+FROM Members 
+WHERE YEAR(join_date) = '2025' AND created_by_admin_id = [Logged_In_Admin_ID]
+GROUP BY MONTH(join_date) 
+ORDER BY month ASC;
+
+# 5. RECENT ACTIVITY
+# Logic: Get the 5 most recent members added by this admin.
+# Query:
+SELECT * FROM Members 
+WHERE created_by_admin_id = [Logged_In_Admin_ID] 
+ORDER BY join_date DESC 
+LIMIT 5;
+
+# 6. TRAINERS MANAGEMENT
+# - List Trainers:
+SELECT * FROM Trainers WHERE created_by_admin_id = [Logged_In_Admin_ID];
+
+# - Add Trainer (Updated Logic):
+# Logic: Admin adds a trainer, including their phone number and specialization.
+# Query:
+INSERT INTO Trainers (full_name, email, phone, specialization, experience_years, password_hash, created_by_admin_id, status, joined_date) 
+VALUES ('Name', 'email@test.com', '1234567890', 'Yoga', 5, 'hashed_pass', [Logged_In_Admin_ID], 'Active', '2025-12-28');
+
+# - Delete Trainer:
+DELETE FROM Trainers WHERE trainer_id = [ID] AND created_by_admin_id = [Logged_In_Admin_ID];
+
+# 7. MEMBERS MANAGEMENT
+# - List Members:
+SELECT * FROM Members WHERE created_by_admin_id = [Logged_In_Admin_ID];
+
+# - Add Member (Updated Logic with Assignment Constraint):
+# Logic 1: Before adding, check if the assigned trainer (if any) is already full (Max 5 members).
+# Check Query:
+SELECT COUNT(*) FROM Members WHERE assigned_trainer_id = [Selected_Trainer_ID];
+# Result: If Count >= 5, STOP and return error: "Trainer limit reached."
+
+# Logic 2: If limit ok, insert the member with detailed info (Height, Weight, Address).
+# Insert Query:
+INSERT INTO Members (full_name, email, fitness_goal, age, weight_kg, height_cm, address, assigned_trainer_id, password_hash, created_by_admin_id, join_date) 
+VALUES ('Name', 'email@test.com', 'Muscle Gain', 25, 75.5, 180.0, '123 Street', [Trainer_ID], 'hashed_pass', [Logged_In_Admin_ID], '2025-12-28');
+
+# - Delete Member:
+DELETE FROM Members WHERE member_id = [ID] AND created_by_admin_id = [Logged_In_Admin_ID];
+
+# 8. MARK ATTENDANCE
+# Logic: Insert a record into the attendance table.
+# Query:
+INSERT INTO TrainerAttendance (trainer_id, date, status, check_in_time, check_out_time) 
+VALUES ([Trainer_ID], '2025-12-27', 'Present', '09:00', '17:00');

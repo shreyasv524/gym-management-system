@@ -1,0 +1,1665 @@
+DEBUG - 2025-12-29 05:14:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 05:14:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 05:15:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 05:15:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 05:15:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-29 05:15:55 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php:202
+Stack trace:
+#0 C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php(202): mysqli->real_connect('localhost', 'root', '', 'gym_management', 3306, '', 0)
+#1 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\gym_project\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\gym_project\app\Controllers\admin_controllers\index.php(47): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_login()
+#6 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+#7 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\gym_project\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\gym_project\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\gym_project\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp\htdocs\gym_project\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\gym_project\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\gym_project\app\Controllers\admin_controllers\index.php(47): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_login()
+#5 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+#6 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\gym_project\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\gym_project\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\gym_project\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp\htdocs\gym_project\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#11 {main}
+CRITICAL - 2025-12-29 05:15:55 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: auth_login]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `Admins`
+WHERE `email` = :email:', [...], false)
+ 3 APPPATH\Controllers\admin_controllers\index.php(47): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_login()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 05:15:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-29 05:15:59 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php:202
+Stack trace:
+#0 C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php(202): mysqli->real_connect('localhost', 'root', '', 'gym_management', 3306, '', 0)
+#1 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\gym_project\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\gym_project\app\Controllers\admin_controllers\index.php(47): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_login()
+#6 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+#7 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\gym_project\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\gym_project\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\gym_project\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp\htdocs\gym_project\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\gym_project\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\gym_project\app\Controllers\admin_controllers\index.php(47): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_login()
+#5 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+#6 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\gym_project\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\gym_project\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\gym_project\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp\htdocs\gym_project\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#11 {main}
+CRITICAL - 2025-12-29 05:15:59 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: auth_login]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `Admins`
+WHERE `email` = :email:', [...], false)
+ 3 APPPATH\Controllers\admin_controllers\index.php(47): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_login()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 05:15:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-29 05:16:04 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php:202
+Stack trace:
+#0 C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php(202): mysqli->real_connect('localhost', 'root', '', 'gym_management', 3306, '', 0)
+#1 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\gym_project\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\gym_project\app\Controllers\admin_controllers\index.php(47): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_login()
+#6 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+#7 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\gym_project\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\gym_project\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\gym_project\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp\htdocs\gym_project\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\gym_project\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\gym_project\app\Controllers\admin_controllers\index.php(47): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_login()
+#5 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+#6 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\gym_project\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\gym_project\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\gym_project\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp\htdocs\gym_project\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#11 {main}
+CRITICAL - 2025-12-29 05:16:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: auth_login]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `Admins`
+WHERE `email` = :email:', [...], false)
+ 3 APPPATH\Controllers\admin_controllers\index.php(47): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_login()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 05:16:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-29 05:16:08 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php:202
+Stack trace:
+#0 C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php(202): mysqli->real_connect('localhost', 'root', '', 'gym_management', 3306, '', 0)
+#1 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\gym_project\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\gym_project\app\Controllers\admin_controllers\index.php(47): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_login()
+#6 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+#7 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\gym_project\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\gym_project\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\gym_project\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp\htdocs\gym_project\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\gym_project\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\gym_project\app\Controllers\admin_controllers\index.php(47): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_login()
+#5 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+#6 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\gym_project\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\gym_project\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\gym_project\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp\htdocs\gym_project\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#11 {main}
+CRITICAL - 2025-12-29 05:16:08 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: auth_login]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `Admins`
+WHERE `email` = :email:', [...], false)
+ 3 APPPATH\Controllers\admin_controllers\index.php(47): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_login()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 05:16:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-29 05:16:12 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php:202
+Stack trace:
+#0 C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php(202): mysqli->real_connect('localhost', 'root', '', 'gym_management', 3306, '', 0)
+#1 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\gym_project\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\gym_project\app\Controllers\admin_controllers\index.php(47): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_login()
+#6 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+#7 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\gym_project\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\gym_project\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\gym_project\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp\htdocs\gym_project\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\gym_project\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\gym_project\app\Controllers\admin_controllers\index.php(47): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_login()
+#5 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+#6 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\gym_project\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\gym_project\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\gym_project\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp\htdocs\gym_project\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#11 {main}
+CRITICAL - 2025-12-29 05:16:12 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: auth_login]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `Admins`
+WHERE `email` = :email:', [...], false)
+ 3 APPPATH\Controllers\admin_controllers\index.php(47): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_login()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 05:16:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-29 05:17:04 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php:202
+Stack trace:
+#0 C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php(202): mysqli->real_connect('localhost', 'root', '', 'gym_management', 3306, '', 0)
+#1 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\gym_project\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `Ad...', Array, false)
+#4 C:\xampp\htdocs\gym_project\app\Controllers\admin_controllers\index.php(36): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_register()
+#6 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+#7 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\gym_project\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\gym_project\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\gym_project\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp\htdocs\gym_project\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\gym_project\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `Ad...', Array, false)
+#3 C:\xampp\htdocs\gym_project\app\Controllers\admin_controllers\index.php(36): CodeIgniter\Database\BaseBuilder->insert(Array)
+#4 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_register()
+#5 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+#6 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\gym_project\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\gym_project\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\gym_project\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\xampp\htdocs\gym_project\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#11 {main}
+CRITICAL - 2025-12-29 05:17:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: auth_register]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `Admins` (`full_name`, `username`, `email`, `password_hash`) VALUES (:full_name:, :username:, :email:, :password_hash:)', [...], false)
+ 3 APPPATH\Controllers\admin_controllers\index.php(36): CodeIgniter\Database\BaseBuilder->insert([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->auth_register()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 05:17:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 05:17:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 05:17:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 05:29:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 05:29:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 05:29:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 05:29:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 05:50:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 05:50:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 05:51:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-29 05:51:33 --> mysqli_sql_exception: Unknown column 'gym_package' in 'field list' in C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\gym_project\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `Me...', 0)
+#1 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `Me...')
+#2 C:\xampp\htdocs\gym_project\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `Me...')
+#3 C:\xampp\htdocs\gym_project\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `Me...', Array, false)
+#4 C:\xampp\htdocs\gym_project\app\Controllers\admin_controllers\index.php(228): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(933): App\Controllers\admin_controllers\index->add_member()
+#6 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+#7 C:\xampp\htdocs\gym_project\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\gym_project\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\gym_project\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\gym_project\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp\htdocs\gym_project\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2025-12-29 05:51:33 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gym_package' in 'field list'
+[Method: POST, Route: add_member]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `Members` (`full_name`, `email`, `fitness_goal`, `address`, `age`, `weight_kg`, `height_cm`, `assigned_trainer_id`, `gym_package`, `amount`, `password_hash`, `join_date`, `created_by_admin_id`) VALUES (:full_name:, :email:, :fitness_goal:, :address:, :age:, :weight_kg:, :height_cm:, :assigned_trainer_id:, :gym_package:, :amount:, :password_hash:, :join_date:, :created_by_admin_id:)', [...], false)
+ 2 APPPATH\Controllers\admin_controllers\index.php(228): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->add_member()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+CRITICAL - 2025-12-29 05:51:33 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gym_package' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `Members` (`full_name`, `email`, `fitness_goal`, `address`, `age`, `weight_kg`, `height_cm`, `assigned_trainer_id`, `gym_package`, `amount`, `password_hash`, `join_date`, `created_by_admin_id`) VALUES (\'abc def ghi\', \'abc@gmail.com\', \'aksdjl\', \'aldkjlskjf\', \'44\', \'50\', \'5\', \'2\', \'3 Months\', \'3000\', \'$2y$10$pKpe7lOpxhGuJMKfJ5F3xOqynHURlzSrvfpyJ6k4V9i3ihWdHJq7G\', \'2025-12-29\', \'1\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `Members` (`full_name`, `email`, `fitness_goal`, `address`, `age`, `weight_kg`, `height_cm`, `assigned_trainer_id`, `gym_package`, `amount`, `password_hash`, `join_date`, `created_by_admin_id`) VALUES (\'abc def ghi\', \'abc@gmail.com\', \'aksdjl\', \'aldkjlskjf\', \'44\', \'50\', \'5\', \'2\', \'3 Months\', \'3000\', \'$2y$10$pKpe7lOpxhGuJMKfJ5F3xOqynHURlzSrvfpyJ6k4V9i3ihWdHJq7G\', \'2025-12-29\', \'1\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `Members` (`full_name`, `email`, `fitness_goal`, `address`, `age`, `weight_kg`, `height_cm`, `assigned_trainer_id`, `gym_package`, `amount`, `password_hash`, `join_date`, `created_by_admin_id`) VALUES (:full_name:, :email:, :fitness_goal:, :address:, :age:, :weight_kg:, :height_cm:, :assigned_trainer_id:, :gym_package:, :amount:, :password_hash:, :join_date:, :created_by_admin_id:)', [...], false)
+ 4 APPPATH\Controllers\admin_controllers\index.php(228): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->add_member()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+CRITICAL - 2025-12-29 05:51:33 --> [Caused by] mysqli_sql_exception: Unknown column 'gym_package' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `Members` (`full_name`, `email`, `fitness_goal`, `address`, `age`, `weight_kg`, `height_cm`, `assigned_trainer_id`, `gym_package`, `amount`, `password_hash`, `join_date`, `created_by_admin_id`) VALUES (\'abc def ghi\', \'abc@gmail.com\', \'aksdjl\', \'aldkjlskjf\', \'44\', \'50\', \'5\', \'2\', \'3 Months\', \'3000\', \'$2y$10$pKpe7lOpxhGuJMKfJ5F3xOqynHURlzSrvfpyJ6k4V9i3ihWdHJq7G\', \'2025-12-29\', \'1\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `Members` (`full_name`, `email`, `fitness_goal`, `address`, `age`, `weight_kg`, `height_cm`, `assigned_trainer_id`, `gym_package`, `amount`, `password_hash`, `join_date`, `created_by_admin_id`) VALUES (\'abc def ghi\', \'abc@gmail.com\', \'aksdjl\', \'aldkjlskjf\', \'44\', \'50\', \'5\', \'2\', \'3 Months\', \'3000\', \'$2y$10$pKpe7lOpxhGuJMKfJ5F3xOqynHURlzSrvfpyJ6k4V9i3ihWdHJq7G\', \'2025-12-29\', \'1\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `Members` (`full_name`, `email`, `fitness_goal`, `address`, `age`, `weight_kg`, `height_cm`, `assigned_trainer_id`, `gym_package`, `amount`, `password_hash`, `join_date`, `created_by_admin_id`) VALUES (\'abc def ghi\', \'abc@gmail.com\', \'aksdjl\', \'aldkjlskjf\', \'44\', \'50\', \'5\', \'2\', \'3 Months\', \'3000\', \'$2y$10$pKpe7lOpxhGuJMKfJ5F3xOqynHURlzSrvfpyJ6k4V9i3ihWdHJq7G\', \'2025-12-29\', \'1\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `Members` (`full_name`, `email`, `fitness_goal`, `address`, `age`, `weight_kg`, `height_cm`, `assigned_trainer_id`, `gym_package`, `amount`, `password_hash`, `join_date`, `created_by_admin_id`) VALUES (:full_name:, :email:, :fitness_goal:, :address:, :age:, :weight_kg:, :height_cm:, :assigned_trainer_id:, :gym_package:, :amount:, :password_hash:, :join_date:, :created_by_admin_id:)', [...], false)
+ 5 APPPATH\Controllers\admin_controllers\index.php(228): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->add_member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 05:58:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 05:59:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 05:59:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:06:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-12-29 06:06:18 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(152): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:06:18 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(152): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:06:18 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(152): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:06:18 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(152): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:06:18 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(152): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:06:18 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(152): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:06:18 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(152): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:06:18 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(152): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:06:18 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(152): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:06:18 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(152): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:06:18 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(152): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:06:18 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(152): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 06:08:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:08:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:13:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:13:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:13:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:13:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:13:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:13:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:13:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:13:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:13:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:13:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:13:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:13:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:13:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:16:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-12-29 06:16:57 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:16:57 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:16:57 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:16:57 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:16:57 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:16:57 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:16:57 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:16:57 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:16:57 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:16:57 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:16:57 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:16:57 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 06:17:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:17:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:17:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:17:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-12-29 06:17:33 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:33 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:33 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:33 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:33 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:33 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:33 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:33 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:33 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:33 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:33 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:33 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 06:17:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:17:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-12-29 06:17:42 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:42 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:42 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:42 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:42 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:42 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:42 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:17:42 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 06:17:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:17:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:17:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:17:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:17:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:17:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:17:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:17:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:18:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-12-29 06:18:02 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:18:02 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:18:02 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:18:02 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:18:02 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:18:02 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:18:02 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:18:02 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 06:18:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:18:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-29 06:18:20 --> ErrorException: Undefined array key "status"
+[Method: POST, Route: trainer_auth_login]
+in APPPATH\Controllers\trainer_controllers\TrainerAuth.php on line 31.
+ 1 APPPATH\Controllers\trainer_controllers\TrainerAuth.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "status"', 'C:\\xampp\\htdocs\\gym_project\\app\\Controllers\\trainer_controllers\\TrainerAuth.php', 31)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\trainer_controllers\TrainerAuth->auth_login()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\trainer_controllers\TrainerAuth))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 06:23:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:23:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:23:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:28:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:29:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:29:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:30:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:30:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:35:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:37:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:37:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:37:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:37:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:37:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:37:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:37:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:38:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:38:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:39:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:39:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:39:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:40:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-12-29 06:40:04 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:40:04 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:40:04 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:40:04 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:40:04 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:40:04 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:40:04 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:40:04 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 06:41:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:41:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:42:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:42:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-12-29 06:42:59 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:42:59 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:42:59 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:42:59 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:42:59 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:42:59 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:42:59 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:42:59 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 06:43:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:43:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-12-29 06:43:27 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:43:27 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:43:27 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:43:27 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:43:27 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:43:27 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:43:27 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 06:43:27 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 06:43:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:43:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:43:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:43:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:43:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:43:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:43:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:44:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:46:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:46:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:46:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:47:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:47:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:47:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:47:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:47:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:47:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:47:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:47:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:47:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:47:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:47:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:47:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:47:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:47:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:47:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:47:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:48:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:48:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:48:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:49:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:49:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:49:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:49:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:50:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:50:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:51:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:51:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 06:57:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:00:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:00:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:03:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:03:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:03:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:03:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:04:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:04:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:04:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:04:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:06:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:13:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:13:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:13:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:13:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:13:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:13:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:13:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-12-29 07:13:31 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 07:13:31 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 07:13:31 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 07:13:31 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 07:13:31 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 130.
+ 1 APPPATH\Views\admin_files\member_page.php(130): strpos(null, '1 Month')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 07:13:31 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 131.
+ 1 APPPATH\Views\admin_files\member_page.php(131): strpos(null, '3 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 07:13:31 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 132.
+ 1 APPPATH\Views\admin_files\member_page.php(132): strpos(null, '6 Months')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+WARNING - 2025-12-29 07:13:31 --> [DEPRECATED] strpos(): Passing null to parameter #1 ($haystack) of type string is deprecated in APPPATH\Views\admin_files\member_page.php on line 133.
+ 1 APPPATH\Views\admin_files\member_page.php(133): strpos(null, '1 Year')
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\admin_files\\member_page.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin_files\\member_page', [], true)
+ 5 APPPATH\Controllers\admin_controllers\index.php(155): view('admin_files\\member_page', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\admin_controllers\index->member()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin_controllers\index))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 07:13:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-29 07:13:49 --> ErrorException: Undefined array key "branch_id"
+[Method: POST, Route: member_auth]
+in APPPATH\Controllers\member_controllers\member.php on line 39.
+ 1 APPPATH\Controllers\member_controllers\member.php(39): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "branch_id"', 'C:\\xampp\\htdocs\\gym_project\\app\\Controllers\\member_controllers\\member.php', 39)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\member_controllers\member->auth_login()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\member_controllers\member))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 07:15:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:15:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:15:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:16:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:21:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:21:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:23:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:23:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:24:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:24:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:24:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:24:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:24:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:24:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:29:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:29:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:29:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:29:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:29:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:29:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:30:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:30:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:30:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:30:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:30:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:30:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:30:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:34:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-29 07:34:08 --> ErrorException: Undefined array key "phone_number"
+[Method: GET, Route: member_profile]
+in APPPATH\Views\member_files\member_profile.php on line 52.
+ 1 APPPATH\Views\member_files\member_profile.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "phone_number"', 'C:\\xampp\\htdocs\\gym_project\\app\\Views\\member_files\\member_profile.php', 52)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\member_files\\member_profile.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('member_files\\member_profile', [], true)
+ 5 APPPATH\Controllers\member_controllers\member.php(38): view('member_files\\member_profile', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\member_controllers\member->member_profile()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\member_controllers\member))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 07:37:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-29 07:37:24 --> ErrorException: Undefined array key "current_weight"
+[Method: GET, Route: member_profile]
+in APPPATH\Views\member_files\member_profile.php on line 60.
+ 1 APPPATH\Views\member_files\member_profile.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "current_weight"', 'C:\\xampp\\htdocs\\gym_project\\app\\Views\\member_files\\member_profile.php', 60)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gym_project\\app\\Views\\member_files\\member_profile.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('member_files\\member_profile', [], true)
+ 5 APPPATH\Controllers\member_controllers\member.php(38): view('member_files\\member_profile', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\member_controllers\member->member_profile()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\member_controllers\member))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gym_project\\public\\index.php')
+DEBUG - 2025-12-29 07:39:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:43:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:44:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:44:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:44:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:44:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:45:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:45:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:45:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:45:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:45:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:45:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:45:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:46:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:46:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:46:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:46:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:46:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:46:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:47:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-29 07:47:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
